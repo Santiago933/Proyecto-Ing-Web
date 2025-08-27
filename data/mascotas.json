@@ -1,0 +1,35 @@
+[
+    {
+      "id": 1,
+      "nombre": "Rocky",
+      "edad": "Adulto",
+      "especie": "Perro",
+      "foto": "img/mascotas/perro1.jpg",
+      "historia": "Cariñoso y protector."
+    },
+    {
+      "id": 2,
+      "nombre": "Luna",
+      "edad": "Cachorro",
+      "especie": "Gato",
+      "foto": "img/mascotas/gato1.jpg",
+      "historia": "Juguetona y curiosa."
+    },
+    {
+      "id": 3,
+      "nombre": "Max",
+      "edad": "Adulto",
+      "especie": "Perro",
+      "foto": "img/mascotas/perro2.jpg",
+      "historia": "Tranquilo y leal."
+    },
+    {
+      "id": 4,
+      "nombre": "Mia",
+      "edad": "Cachorro",
+      "especie": "Gato",
+      "foto": "img/mascotas/gato2.jpg",
+      "historia": "Cariñosa y activa."
+    }
+  ]
+  

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Ingresar o Registrarse</title>
+  <link rel="stylesheet" href="./css/styles.css"/>
+  <script src="./js/script.js" defer></script>
+</head>
+<body data-page="auth">
+  <header class="topbar">
+    <nav class="container nav">
+      <a class="brand" href="index.html">Huellitas de Esperanza</a>
+    </nav>
+  </header>
+
+  <main class="container auth">
+    <form class="card form login-form">
+      <h2>Iniciar sesión</h2>
+      <label>Correo
+        <input type="email" id="login-email" required/>
+      </label>
+      <label>Contraseña
+        <input type="password" id="login-password" required/>
+      </label>
+      <button type="submit" class="btn primary">Ingresar</button>
+    </form>
+
+    <form class="card form register-form">
+      <h2>Crear cuenta</h2>
+      <label>Nombre completo
+        <input type="text" id="register-name" required/>
+      </label>
+      <label>Correo
+        <input type="email" id="register-email" required/>
+      </label>
+      <label>Contraseña
+        <input type="password" id="register-password" required/>
+      </label>
+      <label>Rol
+        <select id="register-role" required>
+          <option value="adoptante">Adoptante</option>
+          <option value="refugio">Refugio</option>
+        </select>
+      </label>
+      <button type="submit" class="btn secondary">Registrarme</button>
+      <a class="btn link" href="index.html">Volver al inicio</a>
+    </form>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© 2025 Huellitas de Esperanza · Bogotá</p>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Catálogo de Mascotas</title>
+  <link rel="stylesheet" href="./css/styles.css"/>
+  <script src="./js/script.js" defer></script>
+</head>
+<body data-page="catalog">
+  <header class="topbar">
+    <nav class="container nav">
+      <a class="brand" href="index.html">Huellitas de Esperanza</a>
+      <button class="menu-toggle" aria-label="Abrir menú">☰</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a id="user-session" href="login.html">Ingresar</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h1 class="page-title">Catálogo</h1>
+    <section class="filters">
+      <input type="text" id="search" placeholder="Buscar por nombre…"/>
+      <select id="species">
+        <option value="">Todas las especies</option>
+        <option value="Perro">Perros</option>
+        <option value="Gato">Gatos</option>
+      </select>
+      <select id="age">
+        <option value="">Todas las edades</option>
+        <option value="Cachorro">Cachorros</option>
+        <option value="Adulto">Adultos</option>
+      </select>
+    </section>
+    <section id="catalog" class="cards"></section>
+    <p id="empty-state" class="empty hidden">No se encontraron mascotas.</p>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© 2025 Huellitas de Esperanza · Bogotá</p>
+    </div>
+  </footer>
+</body>
+</html>
